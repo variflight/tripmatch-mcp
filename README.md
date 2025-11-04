@@ -2,6 +2,10 @@
 
 Variflight Tripmatch MCP Server provides a set of tools to query flight and train information.
 
+<a href="https://glama.ai/mcp/servers/@variflight/tripmatch-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@variflight/tripmatch-mcp/badge" alt="Variflight Tripmatch Server MCP server" />
+</a>
+
 ## Variflight API Key
 
 To use the Variflight Tripmatch MCP server, you need to have a Variflight API key. You can get it from [here](https://ai.variflight.com).
@@ -124,4 +128,3 @@ Variflight (https://ai.variflight.com)
 ## Version
 
 Current version: 0.0.2
-
